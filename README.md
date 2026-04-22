@@ -37,3 +37,10 @@ uvicorn app:app --reload
 - Simulates real-world AI backend system
 - Demonstrates LLM integration into production workflows
 - Designed for scalability and automation use cases
+
+## Environment Variables
+
+Set your OpenAI API key:
+
+```bash
+export OPENAI_API_KEY=your_key_here
