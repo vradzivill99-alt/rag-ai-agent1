@@ -42,5 +42,11 @@ uvicorn app:app --reload
 
 Set your OpenAI API key:
 
+## ⚙️ Use Cases
+
+- Business automation
+- AI-powered workflows
+- Backend AI systems
+
 ```bash
 export OPENAI_API_KEY=your_key_here
