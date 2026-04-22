@@ -1,3 +1,8 @@
+## 🚀 Live Capabilities
+
+- AI-powered question answering API
+- Context-aware responses using RAG
+- Production-style backend architecture
 # RAG AI Assistant (Production-Style)
 
 ## Overview
@@ -26,3 +31,9 @@ User Query → Embeddings → Vector Search → Context Injection → LLM → Re
 ```bash
 pip install -r requirements.txt
 uvicorn app:app --reload
+
+## 📊 Impact
+
+- Simulates real-world AI backend system
+- Demonstrates LLM integration into production workflows
+- Designed for scalability and automation use cases
